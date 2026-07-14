@@ -1,0 +1,10 @@
+{
+	"id": "indenture",
+	"name": "Indenture",
+	"version": "1.0.0",
+	"minAppVersion": "0.12.0",
+	"description": "Indenting content under headers based on their level",
+	"author": "alelomuz",
+	"authorUrl": "https://github.com/alelomuz",
+	"isDesktopOnly": false
+}
